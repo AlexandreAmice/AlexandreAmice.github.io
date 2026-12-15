@@ -1,6 +1,6 @@
 ---
 title: Certifying Trajectories in Seconds
-summary: In 1.21 seconds, our algorithm verified that a two-arm robot’s planned motion was collision-free.
+summary: Formally verifying the safety of complicated trajectories at scale.
 tags:
   - Geometry
 date: "2023-10-02T00:00:00Z"
