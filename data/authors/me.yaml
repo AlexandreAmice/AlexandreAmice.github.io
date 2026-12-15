@@ -9,15 +9,11 @@ name:
   pronunciation: ""
 status:
   icon: ""
-role: "Recent PhD Graduate from MIT CSAIL/LIDS"
+role: "Member of Technical Staff at Arda Industries"
 bio: |-
-  I recently earned my PhD in Electrical Engineering and Computer Science from MIT (May 2026) working with Pablo Parrilo and Russ Tedrake at the intersection of mathematical optimization, robotics, and reliable autonomy. **I am on the job market!** I am looking for research positions in optimization, robotics, and AI.
+  I’m a roboticist at [Arda Industries](https://arda.ai/), working on dexterous manipulation for manufacturing. I work across the stack and lead our efforts in both large-scale simulation for reinforcement learning and low-level control on real hardware.
 
-
-  My research develops scalable algorithms for high-performance decision-making, particularly in robotics. I am interested in the entire decision-making pipeline, from high-level modeling, high-performance solver implementations, and low-level linear algebra to enable faster optimal decisions. I specialize in semidefinite programming and sums-of-squares optimization and development of convex optimization solvers. A central theme in my work is turning mathematical structure into computation. 
-  I build algorithms that exploit polynomial, conic, and graph structure to make difficult problems tractable, and am committed to distributing robust, open-source implementations of my methods. 
-
-  I wrote CCosmo, a C++ first-order conic solver family, and VEGA, a decomposition solver for Graphs of Convex Sets. I am also an active contributor to Drake's optimization, geometry, and planning stack. I am interested in industrial research roles where rigorous optimization, scalable algorithms, and high-quality software can push the frontier of AI, robotics, autonomy, and scientific computing.
+  I earned my PhD in [EECS at MIT](https://www.eecs.mit.edu/) in 2026, working with [Pablo Parrilo](https://www.mit.edu/~parrilo/) and [Russ Tedrake](https://locomotion.csail.mit.edu/russt.html) on optimization and model-based methods for robotics. [My thesis](/uploads/amice_dissertation.pdf) explored how to exploit the algebraic structure of robotics problems, with an emphasis on convex optimization and high-performance computing.
 # affiliations:
 #   - name: "MIT"
 links:
@@ -37,28 +33,32 @@ interests:
   - "Motion Planning"
 
 experience:
-  - role: "Doctoral Student"
+  - role: "Member of Technical Staff"
+    org: "Arda Industries"
+    company_logo: arda
+    summary: "Robotics researcher and engineer working on dexterous manipulation for manufacturing."
+    start: "2026-10-01"
+    end: ""
+  - role: "Research Assistant"
     org: "MIT"
     start: "2020-08-01"
     end: "2026-05-31"
     summary: "Member of Russ Tedrake's Robot Locomotion Group and Pablo Parrilo's Optimization Group."
-    date_start: "2020-08-01"
-    date_end: "2026-05-31"
     company_logo: mit_logo
   - role: "Open Source Developer"
     org: "Drake Robotics Toolbox"
-    start: "2022-01-01"
-    company_url: drake.mit.edu
+    start: "2021-08-01"
+    company_url: "https://drake.mit.edu"
     company_logo: drake-dragon
     summary: "Contributions to planning, mathematical optimization, and symbolic algebra packages."
   - role: "Research Intern"
     org: "Robotics and AI Institute"
-    start: "2023-05-30"
-    end: "2023-09-30"
+    start: "2023-06-01"
+    end: "2023-08-31"
     company_logo: rai
     summary: "Research in model-based control of highly dynamical systems."
   - role: "Robotic Perception Intern"
-    org: "Uber Advanced Technology Group"
+    org: "Uber Advanced Technologies Group"
     start: "2019-05-31"
     end: "2019-08-20"
     company_logo: uber
@@ -68,14 +68,14 @@ education:
     institution: "MIT"
     institution_logo: mit_logo
     start: "2020-08-01"
-    end: ""
-    summary: "Thesis: Strong Convex Relaxations and Tailored Conic Solvers with Application in Robotics"
+    end: "2026-05-31"
+    summary: "Thesis: Strong Convex Relaxations and Tailored Conic Solvers with Applications in Robotics"
   - degree: "MS Robotics"
     institution: "University of Pennsylvania"
     institution_logo: penn-logo
-    summary: "Thesis: Optimal Constraint Relaxation; Theory and Application to Problems in Robotics"
-    start: "2018-01-01"
-    end: "2020-08-01"
+    summary: "Thesis: Optimal Constraint Relaxation: Theory and Application to Problems in Robotics"
+    start: "2018-08-01"
+    end: "2020-05-31"
   - degree: "BSE Electrical Engineering and Mathematics"
     institution: "University of Pennsylvania"
     institution_logo: penn-logo

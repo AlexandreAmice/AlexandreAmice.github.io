@@ -19,6 +19,7 @@
 - Prefer kebab-case names for folders and files (e.g., `content/project/my-project/index.md`).
 - Keep dates in `YYYY-MM-DD` format and use Hugo’s `weight`/`date` fields for ordering.
 - Avoid editing generated files in `public/`, `resources/`, or `hugo_stats.json` by hand.
+- Edit and build CVs only in the separate `Amice-CV` repository. Use `pnpm run sync:cv` to copy its public `cv.pdf` unchanged into the website.
 
 ## Testing Guidelines
 - No automated test suite is configured. Validate changes by running `pnpm dev` and doing a quick visual pass, then `pnpm build` to ensure a clean production build.

@@ -8,8 +8,8 @@ hugoblox:
   identity:
     name: Alexandre Amice
     type: person
-    tagline: ""
-    description: ""
+    tagline: "Robotics · Optimization · Motion Planning"
+    description: "Alexandre Amice is a robotics researcher and engineer at Arda Industries, working on dexterous manipulation for manufacturing. MIT EECS PhD with a background in motion planning, optimization, and numerical software."
 
   # ────────────────────────────────────────────────────────────────────────────
   # THEME

@@ -1,0 +1,9 @@
+Source: https://framerusercontent.com/modules/V5P1cqymxkPPsC6eZVUG/qZ47MMUbZHmRR0Bgyrt3/icon.svg
+Retrieved: 2026-10-17
+Found in: the CSS logo mask in the user-supplied saved arda.ai homepage.
+
+arda-wordmark.svg preserves the original wordmark geometry with a fixed blue fill.
+arda.svg contains only the original symbol paths, with unchanged geometry,
+cropped to their bounds and given the same blue fill for the experience badge.
+
+Brand blue: #2764ff (rgb(39, 100, 255)), from the saved homepage CSS color tokens.

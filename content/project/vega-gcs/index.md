@@ -1,6 +1,6 @@
 ---
 title: "VEGA: Decomposition Solver for Graphs of Convex Sets"
-summary: Parallel decomposition methods and benchmark infrastructure for large graph-of-convex-sets planning relaxations.
+summary: I built a solver that splits large motion planning problems into parallel tasks.
 tags:
   - Optimization Software
   - Graph of Convex Sets
