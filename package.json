@@ -7,7 +7,8 @@
   "scripts": {
     "dev": "./scripts/hugo server --disableFastRender",
     "build": "./scripts/hugo --minify && pnpm run pagefind",
-    "pagefind": "pagefind --site public"
+    "pagefind": "PATH=\"$PATH:$PWD/tools/bin\" pagefind --site public",
+    "sync:cv": "cp ../Amice-CV/cv.pdf static/uploads/Amice_CV.pdf"
   },
   "dependencies": {
     "@tailwindcss/cli": "^4.1.12",

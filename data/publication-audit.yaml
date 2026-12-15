@@ -1,0 +1,74 @@
+scholar_profile: https://scholar.google.com/citations?user=eYY2nMYAAAAJ&hl=en
+checked_on: '2026-10-17'
+scholar_rows: 21
+distinct_works: 17
+decisions:
+  - Keep one entry per work; consolidate duplicate Scholar records and the earlier Suboptimal controller synthesis title into the published controller paper.
+  - Use final journal issue years for IJRR (2024) and TAC (2022), rather than their online-first or Scholar years (2023 and 2021).
+  - Use the confirmed WAFR 2026 conference version for the shortest-walk paper, retaining its 2025 arXiv link and existing page URL.
+  - Use June 1, 2026 from the workshop website for CCosmo and implied equalities, whose Scholar records have no year.
+  - Keep the full author list and order from the papers, rather than copying Scholar abbreviations or truncation.
+primary_sources:
+  - https://sites.google.com/robotics.utias.utoronto.ca/icra26-frontiers-optimization/
+  - https://algorithmic-robotics.org/alls/
+  - https://tommycohn.com/
+  - https://arxiv.org/abs/2310.02875
+  - https://doi.org/10.1177/02783649231201437
+  - https://doi.org/10.1109/TAC.2021.3071024
+  - https://doi.org/10.1109/CDC51059.2022.9993070
+works:
+  - page: morozov-2025-mixed
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:_FxGoFyzp5QC
+  - page: graesdal-2026-semidefinite
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:0EnyYjriUFMC
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:5nxA0vEk-isC
+  - page: amice-2026-implied
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:hqOjcs7Dif8C
+  - page: amice-2026-ccosmo
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&cstart=20&pagesize=80&citation_for_view=eYY2nMYAAAAJ:UebtZRa9Y70C
+  - page: cohn-2026-framework
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:LkGwnXOMwfcC
+  - page: dai-2023-certified
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:zYLM7Y9cAGgC
+  - page: graesdal-2024-towards
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:eQOLeE2rZwMC
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:8k81kl-MbHgC
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:MXK_kJrjxJIC
+  - page: werner-2024-approximate
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:W7OEmFMy1HYC
+  - page: amice-2024-certifying
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:YsMSGLbcyi4C
+  - page: morozov-2024
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:ufrVoPGSRksC
+  - page: yang-2023-approximate
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:Y0pCki6q_DkC
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:Tyk-4Ss8FVUC
+  - page: amice-2022-poset
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:UeHWp8X0CEIC
+  - page: chamon-2021-approximately
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:d1gkVwhDpl0C
+  - page: yang-2022-discrete
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:9yKSN-GCB0IC
+  - page: amice-2022-finding
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:2osOgNQ5qMEC
+  - page: chamon-2020-resilient
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:u-x6o8ySG0sC
+  - page: chamon-2019-matroid
+    scholar_records:
+      - https://scholar.google.com/citations?view_op=view_citation&hl=en&user=eYY2nMYAAAAJ&citation_for_view=eYY2nMYAAAAJ:u5HHmVD_uO8C

@@ -2,19 +2,23 @@
 set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PATH="$PATH:$ROOT_DIR/tools/bin"
 
-HUGO_BIN=""
-if [[ -x "$ROOT_DIR/tools/hugo-0.154.2/hugo" ]]; then
-  HUGO_BIN="$ROOT_DIR/tools/hugo-0.154.2/hugo"
-elif [[ -x "$ROOT_DIR/tools/hugo/hugo" ]]; then
-  HUGO_BIN="$ROOT_DIR/tools/hugo/hugo"
-else
-  HUGO_BIN="hugo"
-fi
-
-if [[ -x "$ROOT_DIR/tools/go/bin/go" ]]; then
+if ! command -v go >/dev/null 2>&1 && [[ -x "$ROOT_DIR/tools/go/bin/go" ]]; then
   export PATH="$ROOT_DIR/tools/go/bin:$PATH"
   export GOPATH="${GOPATH:-$ROOT_DIR/.gopath}"
 fi
 
-exec "$HUGO_BIN" "$@"
+if command -v hugo >/dev/null 2>&1; then
+  exec hugo "$@"
+fi
+
+# Older checkouts can contain a Hugo executable for a different OS.
+for candidate in "$ROOT_DIR/tools/hugo-0.154.2/hugo" "$ROOT_DIR/tools/hugo/hugo"; do
+  if [[ -x "$candidate" ]] && "$candidate" version >/dev/null 2>&1; then
+    exec "$candidate" "$@"
+  fi
+done
+
+echo "Install Hugo Extended (see hugoblox.yaml) on PATH or in tools/bin." >&2
+exit 127

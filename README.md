@@ -1,176 +1,55 @@
-# [The Academic CV That Gets You Hired](https://github.com/HugoBlox/hugo-theme-academic-cv)
+# Alexandre Amice
 
-[![Screenshot](.github/preview.webp)](https://hugoblox.com/templates/academic-cv/start/?utm_source=github&utm_medium=readme)
+Source for [alexandreamice.github.io](https://alexandreamice.github.io/), a personal site covering robotics, optimization, software, publications, and teaching. Hugo builds the site with Hugo Blox and Tailwind CSS. Pagefind indexes the generated pages.
 
-<h1 align="center">The Portfolio That Works While You Sleep</h1>
+## Preview and build
 
-<p align="center">
-  <strong>Your unfair advantage in academia.</strong><br/>
-  Stop sending PDFs into the void. Build a living portfolio that boosts citations and lands offers.<br/>
-  Trusted by 250,000+ researchers at <strong>MIT, Stanford, and Google</strong>.
-</p>
+Use Hugo Extended 0.154.3, Go, Node.js, and pnpm 10.14.0. The Hugo version is pinned in `hugoblox.yaml` and the pnpm version in `package.json`. The preview and build scripts also look in `tools/bin` for local executables.
 
-<p align="center">
-  <a href="https://hugoblox.com/templates/academic-cv/start?utm_source=github&utm_medium=readme"><b>🚀 Launch Free (60s)</b></a>
-  &nbsp;•&nbsp;
-  <a href="https://hugoblox.com/templates/?open=academic-cv&loading=true&utm_source=github&utm_medium=readme">Live Demo</a>
-  &nbsp;•&nbsp;
-  <a href="https://marketplace.visualstudio.com/items?itemName=hugoblox.hugoblox-studio"><b>Visual Editor</b></a>
-</p>
-
-<p align="center">
-  <a href="https://discord.gg/z8wNYzb"><img src="https://img.shields.io/discord/722225264733716590?label=Join%20Discord&style=social" alt="Discord"></a>
-  <a href="https://github.com/HugoBlox/hugo-theme-academic-cv"><img src="https://img.shields.io/github/stars/HugoBlox/hugo-theme-academic-cv?label=Star%20Academic%20CV&style=social" alt="GitHub Stars"></a>
-</p>
-
----
-
-## Why This Template?
-
-Most CVs are static PDFs that get lost in the pile. This is an **intelligent portfolio** that works 24/7 to advance your career.
-
-- **🔮 Future-Proof:** Your content lives in simple **Markdown**. No database to break, no lock-in.
-- **🤖 AI-Ready:** Optimized for search engines and LLMs, so your work is found and cited.
-- **⚡ Zero Maintenance:** Auto-import citations from BibTeX and focus on research.
-- **✍️ Edit Visually:** Use **HugoBlox Studio** in VS Code — no coding needed. Full capabilities in Pro.
-
-<p align="center">
-  <a href="https://hugoblox.com/templates/academic-cv/start?utm_source=github&utm_medium=readme">
-    <img src="https://img.shields.io/badge/⚡️%20Get%20Your%20CV%20in%2060s-ff4655?style=for-the-badge" 
-    alt="Deploy this template" width="400">
-  </a>
-</p>
-
-![HugoBlox Studio in Action](https://raw.githubusercontent.com/HugoBlox/kit/main/.github/media/studio/slide-1.webp)
-_HugoBlox Studio: Drag-and-drop page builder inside VS Code._
-
-> "My citations went up 3x after switching to this template. The citation auto-sync feature is a lifesaver."
-> — **Dr. Zhang**, AI Research Scientist, Meta
-
----
-
-## Who This Is For
-
-- Students and grads applying to top labs and industry roles
-- Researchers who want a living, citable portfolio
-- Faculty/PIs showcasing publications, talks, and group news
-
----
-
-## Features
-
-| Feature                        | Benefit                                                         |
-| :----------------------------- | :-------------------------------------------------------------- |
-| **Markdown, Jupyter, RStudio** | Write in the tools you already use.                             |
-| **Auto-Update Citations**      | Drop in a BibTeX file; formatted lists generated automatically. |
-| **Visual Editor**              | Drag-and-drop blocks to build pages in minutes.                 |
-| **Global CDN**                 | Blazing fast load times (100/100 Lighthouse scores).            |
-| **Privacy First**              | You own your data. Host for free on GitHub Pages.               |
-
----
-
-## Notebook → Posts and Slides
-
-- Publish your actual `.ipynb` as beautiful long-form posts — code, outputs, and narrative kept intact.
-- Slides in Markdown with Reveal.js: math, syntax highlight, diagrams, speaker notes.
-- Coming soon: **Notebook → Slides (beta)**. Request early access in Discord.
-
-Learn more: docs on [Notebooks](https://docs.hugoblox.com/reference/markdown/#-notebooks) and [Slides](https://docs.hugoblox.com/guides/slides/).
-
----
-
-## Why Go Pro (from $8/m)
-
-- Enhanced HugoBlox Studio visual editor — save 10–20 hours setting up and polishing
-- Premium CV & Resumé designs — make an unforgettable first impression
-- Pro blocks, remove attribution, and priority support
-
----
-
-## Free vs Pro
-
-| Feature          | Academic CV (Free)   | Academic CV Pro & Resumé Pro |
-| ---------------- | -------------------- | ---------------------------- |
-| Design           | Professional & clean | Premium designs              |
-| Layouts          | Standard sections    | Advanced timelines & layouts |
-| Courses/Lectures | Basic                | Fully-Featured               |
-| First Impression | Strong               | Unforgettable                |
-| Discord Support  | Community            | Priority                     |
-
-<p align="center">
-  <a href="https://hugoblox.com/pro?utm_source=github&utm_medium=readme"><b>💎 Upgrade to Pro</b></a><br/>
-  <a href="https://hugoblox.com/templates/academic-cv-pro/start?utm_source=github&utm_medium=readme">✨ Deploy Academic CV Pro</a>
-  &nbsp;•&nbsp;
-  <a href="https://hugoblox.com/templates/resume-pro/start?utm_source=github&utm_medium=readme">📄 Deploy Resumé Pro</a>
-</p>
-
----
-
-## Get Started
-
-### Option 1: No-Code (Fastest)
-
-Launch a fully hosted site in your browser. No software to install.
-
-👉 [**Launch in Browser (Free)**](https://hugoblox.com/templates/academic-cv/start?utm_source=github&utm_medium=readme)
-
-### Option 2: Studio (Visual Editor)
-
-1. Install [HugoBlox Studio](https://marketplace.visualstudio.com/items?itemName=hugoblox.hugoblox-studio) for VS Code
-2. Open this project and edit visually
-
-### Option 3: CLI (Developers)
-
-1. Install [Hugo](https://docs.hugoblox.com/start/cli/)
-2. Create your site with the CLI:
-
-```bash
-npx hugoblox create site --template academic-cv
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
----
+Open [localhost:1313](http://localhost:1313/). Check the homepage on desktop and mobile, follow the CV and project links, and test a publication's Cite button. Stop the server with Ctrl+C and run `pnpm build` for the production site and search index.
 
-## FAQ
+## Update the site
 
-- Do I need to know Hugo? No — you can edit visually or write Markdown.
-- Can I host for free? Yes — GitHub Pages/Netlify are supported.
-- Can I export/migrate later? Yes — your site is just files.
-- Can I cancel Pro anytime? Yes.
+| Change | Files |
+| --- | --- |
+| Biography, contact links, experience, education | `data/authors/me.yaml` |
+| Search and sharing description | `config/_default/params.yaml` |
+| Navigation | `config/_default/menus.yaml` |
+| Homepage sections and number of featured projects | `content/_index.md` |
+| Featured project order | `homepage_order` rules in `content/project/_index.md` |
+| Project pages and images | `content/project/<slug>/index.md` and the adjacent `featured.*` file |
+| Course material | `content/teaching/` |
 
----
+Use YAML front matter and dates in `YYYY-MM-DD` format. Keep existing URLs stable when updating titles or publication years.
 
-## Community & Support
+### Publications
 
-- 💬 [**Discord Community**](https://discord.gg/z8wNYzb)
-- 📚 [**Documentation**](https://docs.hugoblox.com/?utm_source=github&utm_medium=readme)
-- 🐦 [**Follow on X**](https://x.com/BuildLore)
-- ⭐ [**Star on GitHub**](https://github.com/HugoBlox/kit)
+1. Add the BibTeX record to `data/publications.bib`. Keep its citation key stable.
+2. Create or update `content/publication/<slug>/index.md` and `cite.bib`. Check author order, venue, date, DOI, and paper links. Commit both files.
+3. Make any corresponding CV bibliography changes in the separate `Amice-CV` repository.
 
----
+The [publication import workflow](.github/workflows/import-publications.yml) runs when the bibliography changes on `main` and can propose new pages in a pull request. To import missing entries locally, use a temporary Python environment.
 
-MIT © 2016-Present [George Cushen](https://georgecushen.com)
-
-<!--START_SECTION:news-->
-<!--END_SECTION:news-->
-
-# Personal edits
-
-To a local preview do `pnpm dev`
-
-## Publication import (local)
-
-This repo keeps the BibTeX file at `data/publications.bib` and imports into
-`content/publication/`.
-
-```bash
-python -m venv /tmp/academic-venv
+```sh
+python3 -m venv /tmp/academic-venv
 source /tmp/academic-venv/bin/activate
-python -m pip install --upgrade pip
-pip install "academic>=0.10.0"
-
+python -m pip install "academic>=0.10.0"
 academic import data/publications.bib content/publication/ --compact --verbose
 ```
 
-Notes:
-- Existing publication folders are skipped unless you add `--overwrite`.
-- The GitHub Action is configured to read `data/publications.bib`.
+Review the imported pages for duplicate works and preserve hand-edited metadata. The import skips existing directories by default. [Publication audit notes](data/publication-audit.yaml) explain the choices for duplicate records and publication dates.
+
+### Public CV
+
+Edit and build the public CV only in the separate `Amice-CV` repository. After reviewing its public `cv.pdf`, run `pnpm run sync:cv` from this repository. This copies the PDF unchanged from `../Amice-CV/cv.pdf` to `static/uploads/Amice_CV.pdf`. Commit the updated PDF here. The site build and deployment use the checked-in PDF and require no access to the CV repository.
+
+## Deployment
+
+Pushing to `main` starts the [GitHub Pages workflow](.github/workflows/deploy.yml). It builds Hugo, indexes the site, and deploys the result. After deployment, verify the live homepage, publications, and CV. Hugo generates `public/`, `resources/`, and `hugo_stats.json` locally. Leave those files out of commits.
+
+This site uses the [Hugo Blox Academic CV theme](https://github.com/HugoBlox/theme-academic-cv). See [LICENSE.md](LICENSE.md) for the template license.
